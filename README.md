@@ -33,7 +33,7 @@ Use $pdf-to-markdown to convert this PDF into markdown and assets.
 After this repository is published, install with:
 
 ```text
-$skill-installer install https://github.com/Tau628/journal-paper-to-markdown-skill/tree/main/skills/pdf-to-markdown
+$skill-installer install https://github.com/Tauhidul-Islam/journal-paper-to-markdown-skill/tree/main/skills/pdf-to-markdown
 ```
 
 Restart Codex after installation.
@@ -99,3 +99,4 @@ MinerU is the conversion engine. This skill adds operational safety:
 ## License
 
 MIT
+
