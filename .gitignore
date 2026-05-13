@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pdf-to-markdown-work/
+conversion-manifest.json
+*-assets/
+*.md.tmp

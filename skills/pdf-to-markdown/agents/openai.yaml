@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF to Markdown"
+  short_description: "Low-token MinerU PDF conversion"
+  default_prompt: "Use $pdf-to-markdown to convert PDFs into markdown and assets safely with minimal context usage."
