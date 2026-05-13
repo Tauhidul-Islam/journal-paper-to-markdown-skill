@@ -1,6 +1,6 @@
-# PDF to Markdown Skill
+# Journal Paper to Markdown Skill
 
-Low-token, script-first Codex skill for converting PDFs to markdown with MinerU.
+Low-token, script-first Codex skill for converting journal-paper PDFs to markdown with MinerU.
 
 The skill keeps Codex context usage low by putting the expensive conversion workflow in bundled scripts instead of repeatedly loading implementation details into the prompt. Codex only needs the short `SKILL.md` instructions, then runs deterministic scripts for doctor checks, setup, conversion, manifests, resume, and abort cleanup.
 
@@ -33,7 +33,7 @@ Use $pdf-to-markdown to convert this PDF into markdown and assets.
 After this repository is published, install with:
 
 ```text
-$skill-installer install https://github.com/Tau628/pdf-to-markdown-skill/tree/main/skills/pdf-to-markdown
+$skill-installer install https://github.com/Tau628/journal-paper-to-markdown-skill/tree/main/skills/pdf-to-markdown
 ```
 
 Restart Codex after installation.

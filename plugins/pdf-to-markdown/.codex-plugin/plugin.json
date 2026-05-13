@@ -1,14 +1,14 @@
 {
   "name": "pdf-to-markdown",
   "version": "0.1.0",
-  "description": "Low-token, script-first MinerU PDF-to-markdown conversion for Codex.",
+  "description": "Low-token, script-first MinerU conversion for journal-paper PDFs.",
   "author": {
     "name": "Tau628",
     "email": "",
     "url": ""
   },
-  "homepage": "https://github.com/Tau628/pdf-to-markdown-skill",
-  "repository": "https://github.com/Tau628/pdf-to-markdown-skill",
+  "homepage": "https://github.com/Tau628/journal-paper-to-markdown-skill",
+  "repository": "https://github.com/Tau628/journal-paper-to-markdown-skill",
   "license": "MIT",
   "keywords": [
     "pdf",
@@ -19,9 +19,9 @@
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "PDF to Markdown",
-    "shortDescription": "Low-token MinerU PDF conversion",
-    "longDescription": "Convert one PDF or a folder of PDFs into markdown plus extracted assets with low context usage. The bundled scripts handle MinerU checks, one-at-a-time batch progress, resumable manifests, atomic writes, short scholarly filenames, and interruption cleanup.",
+    "displayName": "Journal Paper to Markdown",
+    "shortDescription": "Low-token journal PDF conversion",
+    "longDescription": "Convert one journal-paper PDF or a folder of journal PDFs into markdown plus extracted assets with low context usage. The bundled scripts handle MinerU checks, one-at-a-time batch progress, resumable manifests, atomic writes, short scholarly filenames, and interruption cleanup.",
     "developerName": "Tau628",
     "category": "Productivity",
     "capabilities": [
@@ -30,9 +30,9 @@
       "Batch Resume",
       "Low Token Usage"
     ],
-    "websiteURL": "https://github.com/Tau628/pdf-to-markdown-skill",
-    "privacyPolicyURL": "https://github.com/Tau628/pdf-to-markdown-skill/blob/main/PRIVACY.md",
-    "termsOfServiceURL": "https://github.com/Tau628/pdf-to-markdown-skill/blob/main/TERMS.md",
+    "websiteURL": "https://github.com/Tau628/journal-paper-to-markdown-skill",
+    "privacyPolicyURL": "https://github.com/Tau628/journal-paper-to-markdown-skill/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/Tau628/journal-paper-to-markdown-skill/blob/main/TERMS.md",
     "defaultPrompt": [
       "Use $pdf-to-markdown to convert this PDF into markdown and assets with minimal context usage.",
       "Use $pdf-to-markdown to convert every PDF in this folder one at a time and resume skipped artifacts."

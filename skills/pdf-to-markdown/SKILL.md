@@ -1,6 +1,6 @@
 ---
 name: pdf-to-markdown
-description: Low-token, script-first PDF-to-markdown conversion using MinerU. Use when Codex needs to convert one PDF or a folder of PDFs into markdown plus extracted assets with minimal context usage, batch progress, resumable manifests, atomic writes, short scholarly filenames, and cleanup of interrupted MinerU/Python conversion jobs. Do not use for OCR-only fallback conversion of journal papers.
+description: Low-token, script-first journal-paper PDF-to-markdown conversion using MinerU. Use when Codex needs to convert one scholarly/journal PDF or a folder of journal PDFs into markdown plus extracted assets with minimal context usage, batch progress, resumable manifests, atomic writes, short scholarly filenames, and cleanup of interrupted MinerU/Python conversion jobs. Do not use for OCR-only fallback conversion of journal papers.
 ---
 
 # PDF To Markdown
